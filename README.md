@@ -22,17 +22,17 @@ and Actions are enabled for the fork.
 
 | Input | Choices / default | Effect |
 |---|---|---|
-| `version` | `7.7.0` | Exact official stable release, used in the ZIP URL |
+| `version` | `7.7.1` | Exact official stable release, used in the ZIP URL |
 | `architecture` | `x64` (default), `x86`, `arm64`, `all` | Each selected architecture builds as a separate job/artifact |
 | `install_policy` | `block-official` (default), `upgrade-official` | Disallow or allow migrating an older official MSI of the **same architecture** |
 | `microsoft_update` | `disabled` (default), `legacy-unchecked`, `legacy-checked` | Remove legacy Microsoft Update UI/action, or restore the two original checkboxes and registration action with selected initial state |
-| `sha256_x64` | Official PowerShell 7.7.0 x64 checksum | ZIP verification for x64 |
-| `sha256_x86` | Official PowerShell 7.7.0 x86 checksum | ZIP verification for x86 |
-| `sha256_arm64` | Official PowerShell 7.7.0 ARM64 checksum | ZIP verification for ARM64 |
+| `sha256_x64` | Official PowerShell 7.7.1 x64 checksum | ZIP verification for x64 |
+| `sha256_x86` | Official PowerShell 7.7.1 x86 checksum | ZIP verification for x86 |
+| `sha256_arm64` | Official PowerShell 7.7.1 ARM64 checksum | ZIP verification for ARM64 |
 
-**Important:** For a version other than `7.7.0`, replace the relevant SHA-256 input(s)
+**Important:** For a version other than `7.7.1`, replace the relevant SHA-256 input(s)
 with the hashes published on that version's official GitHub release page. The defaults
-are **only** for `7.7.0`. Hash mismatches abort packaging. The workflow downloads
+are **only** for `7.7.1`. Hash mismatches abort packaging. The workflow downloads
 ZIP files directly from `https://github.com/PowerShell/PowerShell/releases/`.
 
 ## Reusing MSI sources and WiX across GitHub Actions runs
@@ -141,7 +141,7 @@ on a Windows GitHub Actions runner or installation-tested in this session.
 
 - [PowerShell 7.6.0 Product.wxs](https://github.com/PowerShell/PowerShell/blob/v7.6.0/assets/wix/Product.wxs)
 - [PowerShell 7.6.0 Microsoft Update script](https://github.com/PowerShell/PowerShell/blob/v7.6.0/assets/MicrosoftUpdate/RegisterMicrosoftUpdate.ps1)
-- [PowerShell 7.7 release artifacts and SHA-256 hashes](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0)
+- [PowerShell 7.7 release artifacts and SHA-256 hashes](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.1)
 
 The workflow checks out the 7.6.0 installer files as a separate checkout in the job;
 there is no need to revert PowerShell's upstream MSI-removal PR or fork WiX. The
