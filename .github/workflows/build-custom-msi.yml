@@ -4,10 +4,10 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Stable PowerShell version, e.g. 7.7.0'
+        description: 'Stable PowerShell version, e.g. 7.7.1'
         type: string
         required: true
-        default: '7.7.0'
+        default: '7.7.1'
       architecture:
         description: 'Architecture to build'
         type: choice
@@ -36,20 +36,20 @@ on:
           - legacy-unchecked
           - legacy-checked
       sha256_x64:
-        description: 'Official win-x64.zip SHA-256 (7.7.0 default)'
+        description: 'Official win-x64.zip SHA-256 (7.7.1 default)'
         type: string
         required: true
-        default: '7C74E03B20A75B59715847439D046A6214B1863EE79B187872980F139BB4A05F'
+        default: '8F4C3878C8DA9A5A599C23294FD585AB3C4269A4EC140CF18B7904CDCA132A48'
       sha256_x86:
-        description: 'Official win-x86.zip SHA-256 (7.7.0 default)'
+        description: 'Official win-x86.zip SHA-256 (7.7.1 default)'
         type: string
         required: true
-        default: '1723B1EF5FF7791A77638F05B48168331DF84F51C19FBEC7A1321FE924F3463B'
+        default: 'D97B3DEC79B63BFB5F6BD31F6EE9CF03D4DD8FA5AD1EE352BE4E4B8D8DC48CD7'
       sha256_arm64:
-        description: 'Official win-arm64.zip SHA-256 (7.7.0 default)'
+        description: 'Official win-arm64.zip SHA-256 (7.7.1 default)'
         type: string
         required: true
-        default: '5DC7440CD98F0BA786A44D7DB9205DF5058474FD4DB143CAF7171E8375F34F75'
+        default: 'B0717912547D5EC7C1CF02AB61543FE1034AC6D1E91A4BBA96D317CAB5B9FE42'
 
 permissions:
   contents: read
